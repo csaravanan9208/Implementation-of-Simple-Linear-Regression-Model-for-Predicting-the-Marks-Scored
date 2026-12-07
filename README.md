@@ -104,7 +104,7 @@ print("\nPredictions for new hours", new_hours.flatten(), "=>", np.round(pred_ne
 ### Evaluation metrics
 <img width="832" height="90" alt="image" src="https://github.com/user-attachments/assets/ad31d1f5-a55f-46e0-9de1-8dbd4544b5b3" />
 
-### Example: predict for new students
+### Example : predict for new students
 <img width="718" height="40" alt="image" src="https://github.com/user-attachments/assets/428f4062-05bf-4d2a-98db-b0ebfdcfcaf1" />
 
 
